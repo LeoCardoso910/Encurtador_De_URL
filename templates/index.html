@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Encurtador de URL Flask</title>
+  </head>
+  <body>
+    <h1>🔗 Seu Próprio Encurtador de URL</h1>
+
+    <form action="/encurtar" method="post">
+      <label for="url_longa">Cole sua URL longa aqui:</label><br />
+      <input
+        type="url"
+        id="url_longa"
+        name="url_longa"
+        placeholder="Ex: https://www.google.com/muito/longa/pagina"
+        size="50"
+        required
+      /><br /><br />
+      <input type="submit" value="Encurtar URL" />
+    </form>
+
+    <hr />
+    <p>
+      Aviso: O mapeamento é perdido quando o servidor é reiniciado, pois está
+      apenas em memória (dicionário Python).
+    </p>
+  </body>
+</html>
